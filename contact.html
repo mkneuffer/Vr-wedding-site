@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Eternity VR</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+      tailwind.config = { theme: { extend: { colors: { stone: { 50: '#fafaf9', 100: '#f5f5f4', 200: '#e7e5e4', 800: '#292524', 900: '#1c1917' } } } } }
+    </script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+  <body class="bg-stone-50 text-stone-800 antialiased">
+    
+    <nav class="fixed top-0 left-0 right-0 z-50 transition-all duration-500 bg-white/95 backdrop-blur-md shadow-sm py-4">
+      <div class="max-w-7xl mx-auto px-6 flex items-center justify-between">
+        <a href="index.html" class="flex items-center space-x-2 group">
+          <i data-lucide="glasses" class="w-6 h-6 text-stone-900"></i>
+          <span class="font-serif text-2xl font-semibold tracking-wide text-stone-900">Eternity<span class="font-light italic">VR</span></span>
+        </a>
+        <div class="hidden md:flex items-center space-x-8">
+          <a href="experience.html" class="font-sans text-xs tracking-widest uppercase text-stone-900 hover:text-stone-400 transition-colors">Experience</a>
+          <a href="services.html" class="font-sans text-xs tracking-widest uppercase text-stone-900 hover:text-stone-400 transition-colors">Services</a>
+          <a href="portfolio.html" class="font-sans text-xs tracking-widest uppercase text-stone-900 hover:text-stone-400 transition-colors">Portfolio</a>
+          <a href="contact.html" class="font-sans text-xs tracking-widest uppercase text-stone-900 border-b border-stone-400 pb-1">Contact</a>
+          <a href="contact.html" class="px-6 py-2 border border-stone-900 text-stone-900 hover:bg-stone-900 hover:text-white transition-all duration-300 font-sans text-xs tracking-widest uppercase">Book Now</a>
+        </div>
+        <button id="mobile-menu-btn" class="md:hidden p-2 text-stone-900"><i data-lucide="menu" class="w-6 h-6 menu-icon"></i><i data-lucide="x" class="w-6 h-6 close-icon hidden"></i></button>
+      </div>
+      <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 right-0 bg-white border-t border-stone-100 shadow-lg py-8 px-6 flex flex-col space-y-6 h-screen">
+        <a href="experience.html" class="font-serif text-xl text-stone-800 text-center">Experience</a>
+        <a href="services.html" class="font-serif text-xl text-stone-800 text-center">Services</a>
+        <a href="portfolio.html" class="font-serif text-xl text-stone-800 text-center">Portfolio</a>
+        <a href="contact.html" class="font-serif text-xl text-stone-800 text-center">Contact</a>
+      </div>
+    </nav>
+
+    <div class="pt-32 pb-16 text-center px-6 bg-stone-50">
+      <h1 class="font-serif text-5xl md:text-6xl text-stone-900 mb-6">Secure Your Date</h1>
+      <p class="font-serif text-xl text-stone-600 max-w-2xl mx-auto italic">We accept a limited number of commissions per year.</p>
+    </div>
+
+    <section class="py-12 bg-white max-w-4xl mx-auto px-6 mb-24 rounded-sm shadow-sm">
+      <form class="space-y-8">
+        <div class="grid md:grid-cols-2 gap-8">
+          <div class="space-y-2">
+            <label for="name" class="text-xs font-sans tracking-widest uppercase text-stone-500">Full Names</label>
+            <input type="text" id="name" class="w-full border-b border-stone-300 py-3 focus:outline-none focus:border-stone-900 transition-colors bg-transparent font-serif text-xl" placeholder="Romeo & Juliet" required />
+          </div>
+          <div class="space-y-2">
+            <label for="email" class="text-xs font-sans tracking-widest uppercase text-stone-500">Email Address</label>
+            <input type="email" id="email" class="w-full border-b border-stone-300 py-3 focus:outline-none focus:border-stone-900 transition-colors bg-transparent font-serif text-xl" placeholder="hello@example.com" required />
+          </div>
+        </div>
+        <div class="grid md:grid-cols-2 gap-8">
+          <div class="space-y-2">
+            <label for="date" class="text-xs font-sans tracking-widest uppercase text-stone-500">Wedding Date</label>
+            <input type="date" id="date" class="w-full border-b border-stone-300 py-3 focus:outline-none focus:border-stone-900 transition-colors bg-transparent font-serif text-xl text-stone-600" />
+          </div>
+          <div class="space-y-2">
+            <label for="venue" class="text-xs font-sans tracking-widest uppercase text-stone-500">Venue / Location</label>
+            <input type="text" id="venue" class="w-full border-b border-stone-300 py-3 focus:outline-none focus:border-stone-900 transition-colors bg-transparent font-serif text-xl" placeholder="Lake Como, Italy" />
+          </div>
+        </div>
+        <div class="space-y-2 pt-4">
+          <label for="message" class="text-xs font-sans tracking-widest uppercase text-stone-500">Tell us about your day</label>
+          <textarea id="message" rows="4" class="w-full border-b border-stone-300 py-3 focus:outline-none focus:border-stone-900 transition-colors bg-transparent font-serif text-xl resize-none" placeholder="We are planning a sunset ceremony..."></textarea>
+        </div>
+        <div class="pt-8 flex justify-center">
+          <button type="submit" class="inline-flex items-center justify-center px-8 py-3 transition-all duration-300 font-sans text-sm tracking-widest uppercase letter-spacing-2 bg-stone-900 text-white hover:bg-stone-800 border border-stone-900 w-full md:w-auto min-w-[200px]">Send Inquiry <i data-lucide="arrow-right" class="ml-2 w-4 h-4"></i></button>
+        </div>
+      </form>
+    </section>
+
+    <footer class="bg-stone-900 text-white py-16">
+      <div class="max-w-7xl mx-auto px-6 flex flex-col items-center text-center space-y-8">
+        <a href="index.html" class="flex items-center space-x-2">
+          <i data-lucide="glasses" class="w-8 h-8 text-stone-400"></i>
+          <span class="font-serif text-3xl">Eternity<span class="italic font-light text-stone-400">VR</span></span>
+        </a>
+        <div class="flex gap-6 font-sans text-xs tracking-widest uppercase text-stone-400">
+          <a href="experience.html" class="hover:text-white transition-colors">Experience</a>
+          <a href="services.html" class="hover:text-white transition-colors">Services</a>
+          <a href="portfolio.html" class="hover:text-white transition-colors">Portfolio</a>
+          <a href="contact.html" class="hover:text-white transition-colors">Contact</a>
+        </div>
+        <div class="h-px w-24 bg-stone-800"></div>
+        <div class="text-stone-500 text-xs font-sans tracking-widest uppercase">
+          <p>&copy; 2024 Eternity VR Wedding Videography.</p>
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+    <script>lucide.createIcons();</script>
+  </body>
+</html>

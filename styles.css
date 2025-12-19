@@ -1,0 +1,49 @@
+/* Custom Fonts Setup */
+.font-serif {
+  font-family: 'Cormorant Garamond', serif;
+}
+.font-sans {
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Hide Scrollbar Utilities */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Animations */
+@keyframes fadeInDown {
+  0% { opacity: 0; transform: translateY(-20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-in-down {
+  animation: fadeInDown 0.5s ease-out forwards;
+}
+
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-in-up {
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+
+/* Letter Spacing Utility */
+.letter-spacing-2 {
+  letter-spacing: 0.2em;
+}
+
+/* Selection Color */
+::selection {
+  background-color: #e7e5e4; /* stone-200 */
+  color: #1c1917; /* stone-900 */
+}

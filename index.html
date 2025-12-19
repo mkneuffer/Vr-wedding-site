@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eternity VR | Immersive Wedding Memories</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              stone: { 50: '#fafaf9', 100: '#f5f5f4', 200: '#e7e5e4', 800: '#292524', 900: '#1c1917' }
+            }
+          }
+        }
+      }
+    </script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.11.0"
+  }
+}
+</script>
+</head>
+  <body class="bg-stone-50 text-stone-800 antialiased page-home">
+    
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 transition-all duration-500 bg-transparent py-6">
+      <div class="max-w-7xl mx-auto px-6 flex items-center justify-between">
+        <a href="index.html" class="flex items-center space-x-2 group">
+          <i data-lucide="glasses" class="w-6 h-6 nav-logo-text text-white transition-colors duration-300"></i>
+          <span class="font-serif text-2xl font-semibold tracking-wide nav-logo-text text-white transition-colors duration-300">
+            Eternity<span class="font-light italic">VR</span>
+          </span>
+        </a>
+
+        <!-- Desktop Menu -->
+        <div class="hidden md:flex items-center space-x-8">
+          <a href="experience.html" class="nav-link font-sans text-xs tracking-widest uppercase hover:text-stone-400 transition-colors text-white">Experience</a>
+          <a href="services.html" class="nav-link font-sans text-xs tracking-widest uppercase hover:text-stone-400 transition-colors text-white">Services</a>
+          <a href="portfolio.html" class="nav-link font-sans text-xs tracking-widest uppercase hover:text-stone-400 transition-colors text-white">Portfolio</a>
+          <a href="contact.html" class="nav-link font-sans text-xs tracking-widest uppercase hover:text-stone-400 transition-colors text-white">Contact</a>
+          <a href="contact.html" class="px-6 py-2 border border-white text-white hover:bg-white hover:text-stone-900 transition-all duration-300 font-sans text-xs tracking-widest uppercase nav-cta">Book Now</a>
+        </div>
+
+        <!-- Mobile Toggle -->
+        <button id="mobile-menu-btn" class="md:hidden p-2 text-stone-900">
+          <i data-lucide="menu" class="w-6 h-6 menu-icon text-white"></i>
+          <i data-lucide="x" class="w-6 h-6 close-icon hidden text-stone-900"></i>
+        </button>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 right-0 bg-white border-t border-stone-100 shadow-lg py-8 px-6 flex flex-col space-y-6 animate-fade-in-down h-screen">
+        <a href="experience.html" class="font-serif text-xl text-stone-800 text-center">Experience</a>
+        <a href="services.html" class="font-serif text-xl text-stone-800 text-center">Services</a>
+        <a href="portfolio.html" class="font-serif text-xl text-stone-800 text-center">Portfolio</a>
+        <a href="contact.html" class="font-serif text-xl text-stone-800 text-center">Contact</a>
+        <a href="contact.html" class="w-full text-center py-3 bg-stone-900 text-white font-sans text-xs tracking-widest uppercase">Inquire for Date</a>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="relative h-screen w-full overflow-hidden flex items-center justify-center">
+      <div id="hero-bg" class="absolute inset-0 z-0 bg-cover bg-center transition-transform duration-100 ease-out"
+           style="background-image: url('https://picsum.photos/id/1059/1920/1080'); filter: brightness(0.6);"></div>
+      
+      <div class="relative z-10 text-center px-6 max-w-4xl mx-auto space-y-8 animate-fade-in-up">
+        <span class="block text-white/80 font-sans text-sm tracking-[0.3em] uppercase mb-4 border-b border-white/20 pb-4 w-fit mx-auto">The Future of Memory</span>
+        <h1 class="font-serif text-5xl md:text-7xl lg:text-8xl text-white leading-tight">Relive Your Vows <br /><span class="italic font-light">In 360 Degrees</span></h1>
+        <p class="font-serif text-xl md:text-2xl text-white/90 max-w-2xl mx-auto font-light leading-relaxed">Not just a video. A return ticket to the most beautiful day of your life.</p>
+        <div class="pt-8 flex flex-col md:flex-row gap-4 justify-center items-center">
+          <a href="experience.html" class="inline-flex items-center justify-center px-8 py-3 transition-all duration-300 font-sans text-sm tracking-widest uppercase bg-transparent text-white border border-white hover:bg-white hover:text-stone-900">Discover the Experience</a>
+          <a href="contact.html" class="inline-flex items-center justify-center px-8 py-3 transition-all duration-300 font-sans text-sm tracking-widest uppercase bg-white text-stone-900 hover:bg-stone-200 border border-white">Check Availability</a>
+        </div>
+      </div>
+      <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+        <div class="w-[1px] h-16 bg-gradient-to-b from-white to-transparent opacity-50"></div>
+      </div>
+    </div>
+
+    <!-- Intro Teaser -->
+    <section class="py-24 bg-stone-50">
+      <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+        <div class="space-y-6">
+          <span class="font-sans text-xs tracking-[0.2em] text-stone-500 uppercase">Welcome to Eternity</span>
+          <h2 class="font-serif text-4xl md:text-5xl text-stone-900 leading-tight">Capturing the Unseen Moments</h2>
+          <p class="font-serif text-lg text-stone-600 leading-relaxed">Your wedding day passes in a blur of emotion. Traditional video captures the events, but VR captures the *presence*. We are pioneering a new way to preserve your legacy.</p>
+          <div class="pt-4">
+            <a href="experience.html" class="inline-flex items-center text-stone-900 hover:text-stone-600 font-sans text-sm tracking-widest uppercase border-b border-stone-900 pb-1">
+              Explore the Technology <i data-lucide="arrow-right" class="ml-2 w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+        <div class="relative">
+          <img src="https://picsum.photos/id/250/600/800" alt="Couple holding hands" class="w-full h-auto rounded-sm shadow-xl" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonial -->
+    <section class="py-24 bg-white border-t border-stone-100">
+      <div class="max-w-4xl mx-auto px-6 text-center">
+        <div class="font-serif text-5xl text-stone-200 mb-8">"</div>
+        <p class="font-serif text-2xl md:text-3xl text-stone-800 leading-relaxed mb-8">Putting on the headset was overwhelming in the best way. I felt like I was back at the altar.</p>
+        <div class="font-sans text-xs tracking-widest uppercase text-stone-500">— Elena & Marcus, Married 2023</div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-stone-900 text-white py-16">
+      <div class="max-w-7xl mx-auto px-6 flex flex-col items-center text-center space-y-8">
+        <a href="index.html" class="flex items-center space-x-2">
+          <i data-lucide="glasses" class="w-8 h-8 text-stone-400"></i>
+          <span class="font-serif text-3xl">Eternity<span class="italic font-light text-stone-400">VR</span></span>
+        </a>
+        <div class="flex gap-6 font-sans text-xs tracking-widest uppercase text-stone-400">
+          <a href="experience.html" class="hover:text-white transition-colors">Experience</a>
+          <a href="services.html" class="hover:text-white transition-colors">Services</a>
+          <a href="portfolio.html" class="hover:text-white transition-colors">Portfolio</a>
+          <a href="contact.html" class="hover:text-white transition-colors">Contact</a>
+        </div>
+        <div class="h-px w-24 bg-stone-800"></div>
+        <div class="text-stone-500 text-xs font-sans tracking-widest uppercase">
+          <p>&copy; 2024 Eternity VR Wedding Videography.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+      lucide.createIcons();
+    </script>
+  </body>
+</html>
